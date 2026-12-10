@@ -1,5 +1,7 @@
 # TOP-UP CENTER
 
+**Download the demo APK:** [TOP-UP CENTER v0.1.0](https://github.com/surajxdev/Top-Up-Center/releases/tag/v0.1.0)
+
 A gaming top-up marketplace concept app for Android, built with Flutter and Dart
 as a university mobile application project.
 
