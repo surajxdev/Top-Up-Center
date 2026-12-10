@@ -129,16 +129,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                 icon: Icons.person_add_alt_1,
                 onPressed: _register,
               ),
-              const SizedBox(height: 16),
-              const Text(
-                'DEMO REGISTRATION - your account is kept in memory only and '
-                'is lost when the app restarts.',
-                style: TextStyle(
-                  color: AppColors.textSecondary,
-                  fontSize: 12,
-                  height: 1.4,
-                ),
-              ),
+
             ],
           ),
         ),

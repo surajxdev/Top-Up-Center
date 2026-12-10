@@ -128,27 +128,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     ),
                   ],
                 ),
-                const SizedBox(height: 12),
-                Container(
-                  width: double.infinity,
-                  padding: const EdgeInsets.all(12),
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(12),
-                    border: Border.all(
-                      color: AppColors.cyan.withValues(alpha: 0.5),
-                    ),
-                  ),
-                  child: const Text(
-                    'DEMO LOGIN - accounts are stored in memory only and '
-                    'reset when the app restarts.\n'
-                    'Demo account: demo@topupcenter.com / demo123',
-                    style: TextStyle(
-                      color: AppColors.textSecondary,
-                      fontSize: 12,
-                      height: 1.4,
-                    ),
-                  ),
-                ),
+
               ],
             ),
           ),

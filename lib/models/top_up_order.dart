@@ -1,7 +1,7 @@
 import 'game.dart';
 import 'top_up_package.dart';
 
-/// A DEMO order held in memory only. Nothing is sent to a server.
+
 class TopUpOrder {
   const TopUpOrder({
     required this.reference,

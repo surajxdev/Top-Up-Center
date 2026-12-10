@@ -7,7 +7,6 @@ import 'home_screen.dart';
 import 'orders_screen.dart';
 import 'profile_screen.dart';
 
-/// The frame around the 4 main tabs + the bottom navigation bar.
 class MainShell extends StatelessWidget {
   const MainShell({super.key});
 
